@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Buku الحياة اليومية (Al-Hayāh Al-Yaumiyyah) - Panduan Lengkap Kehidupan Sehari-hari dalam Bahasa Arab oleh Farah Elfaza">
+    <title>الحياة اليومية | Al-Hayāh Al-Yaumiyyah</title>
+    
+    <!-- Google Fonts: Playfair Display (Luxury Heading), Inter (Modern Body), Amiri (Arabic) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+    <style>
+        /* --- CSS VARIABLES & RESET --- */
+        :root {
+            --bg-dark: #0B0D10;
+            --bg-surface: #15181E;
+            --gold-primary: #D4AF37;
+            --gold-light: #F4D06F;
+            --gold-dim: rgba(212, 175, 55, 0.15);
+            --text-primary: #FFFFFF;
+            --text-secondary: #94A3B8;
+            --font-heading: 'Playfair Display', serif;
+            --font-body: 'Inter', sans-serif;
+            --font-arabic: 'Amiri', serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            color: var(--text-primary);
+            font-family: var(--font-body);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        a { text-decoration: none; color: inherit; transition: all 0.3s ease; }
+        
+        /* --- UTILITIES --- */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        .gold-text {
+            color: var(--gold-primary);
+            background: linear-gradient(135deg, var(--gold-primary) 0%, var(--gold-light) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .section-title {
+            font-family: var(--font-heading);
+            font-size: 2.5rem;
+            text-align: center;
+            margin-bottom: 1rem;
+            position: relative;
+            display: inline-block;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 3px;
+            background: var(--gold-primary);
+            margin: 1rem auto 0;
+            border-radius: 2px;
+        }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            background: radial-gradient(circle at 70% 30%, rgba(212, 175, 55, 0.08) 0%, transparent 50%), var(--bg-dark);
+            padding: 4rem 0;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .hero-image-wrapper {
+            position: relative;
+            display: flex;
+            justify-content: center;
+        }
+
+        /* Placeholder styling untuk cover buku agar terlihat bagus meski gambar belum ada */
+        .book-cover {
+            max-width: 380px;
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.8), 0 0 30px var(--gold-dim);
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            transition: transform 0.4s ease;
+        }
+
+        .book-cover:hover {
+            transform: translateY(-10px) rotateY(-5deg);
+        }
+
+        .hero-content h1 {
+            font-family: var(--font-arabic);
+            font-size: 3.5rem;
+            line-height: 1.2;
+            margin-bottom: 0.5rem;
+        }
+
+        .hero-content h2 {
+            font-family: var(--font-heading);
+            font-size: 1.8rem;
+            font-weight: 400;
+            color: var(--text-secondary);
+            margin-bottom: 1.5rem;
+            font-style: italic;
+        }
+
+        .hero-content p {
+            font-size: 1.1rem;
+            color: var(--text-secondary);
+            margin-bottom: 2.5rem;
+            max-width: 500px;
+        }
+
+        .btn-primary {
+            display: inline-block;
+            padding: 1rem 2.5rem;
+            background: linear-gradient(135deg, var(--gold-primary) 0%, #B8962E 100%);
+            color: var(--bg-dark);
+            font-weight: 600;
+            font-size: 1rem;
+            border-radius: 4px;
+            letter-spacing: 0.5px;
+            box-shadow: 0 10px 20px rgba(212, 175, 55, 0.2);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 15px 30px rgba(212, 175, 55, 0.3);
+        }
+
+        /* --- CHAPTERS SECTION --- */
+        .chapters {
+            padding: 6rem 0;
+            background-color: var(--bg-surface);
+        }
+
+        .chapter-list {
+            display: grid;
+            gap: 1rem;
+            max-width: 900px;
+            margin: 3rem auto 0;
+        }
+
+        .chapter-item {
+            display: flex;
+            align-items: center;
+            padding: 1.5rem 2rem;
+            background: var(--bg-dark);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-radius: 8px;
+            transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .chapter-item::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            height: 100%;
+            width: 3px;
+            background: var(--gold-primary);
+            transform: scaleY(0);
+            transition: transform 0.3s ease;
+        }
+
+        .chapter-item:hover {
+            border-color: var(--gold-primary);
+            transform: translateX(8px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        .chapter-item:hover::before {
+            transform: scaleY(1);
+        }
+
+        .chapter-number {
+            font-family: var(--font-heading);
+            font-size: 2rem;
+            color: var(--gold-primary);
+            margin-right: 2rem;
+            opacity: 0.8;
+            min-width: 50px;
+        }
+
+        .chapter-info h3 {
+            font-family: var(--font-arabic);
+            font-size: 1.4rem;
+            margin-bottom: 0.3rem;
+            color: var(--text-primary);
+        }
+
+        .chapter-info p {
+            font-size: 0.95rem;
+            color: var(--text-secondary);
+        }
+
+        .chapter-arrow {
+            margin-left: auto;
+            color: var(--gold-primary);
+            font-size: 1.5rem;
+            opacity: 0;
+            transform: translateX(-10px);
+            transition: all 0.3s ease;
+        }
+
+        .chapter-item:hover .chapter-arrow {
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+        /* Special styling for Exam Chapters */
+        .chapter-item.exam {
+            background: linear-gradient(135deg, rgba(212, 175, 55, 0.08) 0%, var(--bg-dark) 100%);
+            border-color: rgba(212, 175, 55, 0.3);
+        }
+        
+        .chapter-item.exam .chapter-info h3 {
+            font-family: var(--font-heading);
+            font-size: 1.3rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        /* --- AUTHOR SECTION --- */
+        .author {
+            padding: 6rem 0;
+            background: var(--bg-dark);
+        }
+
+        .author-card {
+            display: flex;
+            align-items: center;
+            gap: 3rem;
+            max-width: 800px;
+            margin: 3rem auto 0;
+            padding: 3rem;
+            background: var(--bg-surface);
+            border-radius: 12px;
+            border: 1px solid rgba(212, 175, 55, 0.1);
+        }
+
+        .author-photo-wrapper {
+            flex-shrink: 0;
+            position: relative;
+        }
+
+        .author-photo {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid var(--gold-primary);
+            padding: 4px;
+            background: var(--bg-surface);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        .author-info h3 {
+            font-family: var(--font-heading);
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .author-credentials {
+            color: var(--gold-primary);
+            font-weight: 500;
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        .author-bio {
+            color: var(--text-secondary);
+            margin-bottom: 1.5rem;
+            font-size: 1.05rem;
+        }
+
+        .author-email {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--text-primary);
+            border: 1px solid var(--gold-primary);
+            padding: 0.6rem 1.2rem;
+            border-radius: 4px;
+            font-size: 0.95rem;
+        }
+
+        .author-email:hover {
+            background: var(--gold-primary);
+            color: var(--bg-dark);
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            padding: 3rem 0;
+            text-align: center;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+
+        /* --- RESPONSIVE --- */
+        @media (max-width: 968px) {
+            .hero-grid {
+                grid-template-columns: 1fr;
+                text-align: center;
+                gap: 3rem;
+            }
+            .hero-content p { margin: 0 auto 2.5rem; }
+            .hero-content h1 { font-size: 2.8rem; }
+            
+            .author-card {
+                flex-direction: column;
+                text-align: center;
+                padding: 2rem;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .chapter-item { padding: 1.2rem; }
+            .chapter-number { font-size: 1.5rem; margin-right: 1rem; min-width: 35px; }
+            .chapter-info h3 { font-size: 1.1rem; }
+            .section-title { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-image-wrapper">
+                    <!-- 
+                        PETUNJUK PENGGANTIAN GAMBAR: 
+                        Ganti 'cover-buku.png' dengan file gambar cover buku Anda. 
+                        Pastikan file berada di folder yang sama dengan file HTML ini.
+                    -->
+                    <img src="cover-buku.png" alt="Cover Buku Al-Hayāh Al-Yaumiyyah" class="book-cover" onerror="this.src='https://placehold.co/380x550/15181E/D4AF37?text=Cover+Buku\\n(380x550px)'">
+                </div>
+                
+                <div class="hero-content">
+                    <h1 class="gold-text">الحياة اليومية</h1>
+                    <h2>Al-Hayāh Al-Yaumiyyah — Kehidupan Sehari-hari</h2>
+                    <p>
+                        Sebuah mahakarya literatur pendidikan yang dirancang untuk membawa Anda menguasai kosakata, ungkapan, dan dialog bahasa Arab dalam konteks kehidupan modern sehari-hari. Disusun secara sistematis dari rutinitas pagi hingga interaksi sosial yang kompleks.
+                    </p>
+                    <a href="mailto:farahelfaza80@gmail.com?subject=Pemesanan%20Buku%20Al-Hayāh%20Al-Yaumiyyah" class="btn-primary">Dapatkan Buku Ini</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CHAPTERS SECTION -->
+    <section class="chapters">
+        <div class="container">
+            <h2 class="section-title">Daftar Isi & Pengayaan Materi</h2>
+            
+            <div class="chapter-list">
+                <!-- Bab 1 -->
+                <a href="1.html" target="_blank" class="chapter-item">
+                    <span class="chapter-number">01</span>
+                    <div class="chapter-info">
+                        <h3>الاستيقاظ والنظافة الشخصية</h3>
+                        <p>Bangun Pagi & Kebersihan Diri: Kosakata rutinitas pagi, doa harian, dan adab menjaga kebersihan dalam Islam.</p>
+                    </div>
+                    <span class="chapter-arrow">→</span>
+                </a>
+
+                <!-- Bab 2 -->
+                <a href="2.html" target="_blank" class="chapter-item">
+                    <span class="chapter-number">02</span>
+                    <div class="chapter-info">
+                        <h3>الوجبات اليومية والعادات الغذائية</h3>
+                        <p>Makanan & Kebiasaan Makan: Nama-nama makanan, cara memesan di restoran, dan kosakata gizi seimbang.</p>
+                    </div>
+                    <span class="chapter-arrow">→</span>
+                </a>
+
+                <!-- Bab 3 -->
+                <a href="3.html" target="_blank" class="chapter-item">
+                    <span class="chapter-number">03</span>
+                    <div class="chapter-info">
+                        <h3>الذهاب إلى العمل أو الجامعة</h3>
+                        <p>Perjalanan ke Kerja/Kuliah: Ekspresi terkait transportasi, arah mata angin, dan percakapan formal akademik.</p>
+                    </div>
+                    <span class="chapter-arrow">→</span>
+                </a>
+
+                <!-- Bab 4 -->
+                <a href="4.html" target="_blank" class="chapter-item">
+                    <span class="chapter-number">04</span>
+                    <div class="chapter-info">
+                        <h3>التسوق وإدارة الميزانية</h3>
+                        <p>Berbelanja & Manajemen Anggaran: Angka, mata uang, tawar-menawar, dan dialog di pasar atau mal modern.</p>
+                    </div>
+                    <span class="chapter-arrow">→</span>
+                </a>
+
+                <!-- Bab 5: UTS -->
+                <a href="5.html" target="_blank" class="chapter-item exam">
+                    <span class="chapter-number">05</span>
+                    <div class="chapter-info">
+                        <h3>Ujian Tengah Semester</h3>
+                        <p>Evaluasi komprehensif untuk mengukur pemahaman mahasiswa terhadap materi kehidupan sehari-hari (Bab 1 - 4).</p>
+                    </div>
+                    <span class="chapter-arrow">→</span>
+                </a>
+
+                <!-- Bab 6 -->
+                <a href="6.html" target="_blank" class="chapter-item">
+                    <span class="chapter-number">06</span>
+                    <div class="chapter-info">
+                        <h3>أوقات الفراغ والهوايات</h3>
+                        <p>Waktu Luang & Hobi: Mengekspresikan minat, mengajak teman bermain, dan kosakata olahraga serta seni.</p>
+                    </div>
+                    <span class="chapter-arrow">→</span>
+                </a>
+
+                <!-- Bab 7 -->
+                <a href="7.html" target="_blank" class="chapter-item">
+                    <span class="chapter-number">07</span>
+                    <div class="chapter-info">
+                        <h3>الزيارة والعلاقات الاجتماعية</h3>
+                        <p>Kunjungan & Hubungan Sosial: Adab bertamu, mengucapkan selamat (tebrek), dan menjaga silaturahmi.</p>
+                    </div>
+                    <span class="chapter-arrow">→</span>
+                </a>
+
+                <!-- Bab 8 -->
+                <a href="8.html" target="_blank" class="chapter-item">
+                    <span class="chapter-number">08</span>
+                    <div class="chapter-info">
+                        <h3>السفر والمواصلات العامة</h3>
+                        <p>Perjalanan & Transportasi Umum: Simulasi di bandara/stasiun, memesan tiket, dan bertanya arah di kota baru.</p>
+                    </div>
+                    <span class="chapter-arrow">→</span>
+                </a>
+
+                <!-- Bab 9 -->
+                <a href="9.html" target="_blank" class="chapter-item">
+                    <span class="chapter-number">09</span>
+                    <div class="chapter-info">
+                        <h3>الصحة والزيارة إلى الطبيب</h3>
+                        <p>Kesehatan & Kunjungan ke Dokter: Kosakata anggota tubuh, keluhan penyakit, dan dialog konsultasi kesehatan dasar.</p>
+                    </div>
+                    <span class="chapter-arrow">→</span>
+                </a>
+
+                <!-- Bab 10: UAS -->
+                <a href="10.html" target="_blank" class="chapter-item exam">
+                    <span class="chapter-number">10</span>
+                    <div class="chapter-info">
+                        <h3>Ujian Akhir Semester</h3>
+                        <p>Penilaian akhir yang mencakup seluruh aspek kehidupan sehari-hari (Bab 1 - 9) untuk mengukur kompetensi kebahasaan secara utuh.</p>
+                    </div>
+                    <span class="chapter-arrow">→</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- AUTHOR SECTION -->
+    <section class="author">
+        <div class="container">
+            <h2 class="section-title">Tentang Penulis</h2>
+            
+            <div class="author-card">
+                <div class="author-photo-wrapper">
+                    <!-- 
+                        PETUNJUK PENGGANTIAN GAMBAR: 
+                        Ganti 'photo-penulis.jpg' dengan file foto Anda. 
+                        Pastikan file berada di folder yang sama dengan file HTML ini.
+                    -->
+                    <img src="photo-penulis.jpg" alt="Farah Elfaza" class="author-photo" onerror="this.src='https://placehold.co/180x180/15181E/D4AF37?text=Foto+Penulis'">
+                </div>
+                
+                <div class="author-info">
+                    <h3>Farah Elfaza</h3>
+                    <span class="author-credentials">S1 Pendidikan Bahasa Arab, IAIN Curup</span>
+                    <p class="author-bio">
+                        Seorang akademisi dan pegiat literasi bahasa Arab yang berdedikasi untuk mempermudah pembelajaran bahasa Arab kontekstual. Buku ini merupakan hasil sintesis dari pengalaman akademik dan pengajaran, dirancang khusus untuk membekali pembelajar dengan kemahiran komunikatif yang relevan dengan dinamika kehidupan modern.
+                    </p>
+                    <a href="mailto:farahelfaza80@gmail.com" class="author-email">
+                        <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                        farahelfaza80@gmail.com
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Farah Elfaza. Seluruh hak cipta dilindungi undang-undang.</p>
+            <p style="margin-top: 0.5rem; font-size: 0.8rem; opacity: 0.6;">الحياة اليومية (Al-Hayāh Al-Yaumiyyah) — Kehidupan Sehari-hari</p>
+        </div>
+    </footer>
+
+</body>
+</html>
