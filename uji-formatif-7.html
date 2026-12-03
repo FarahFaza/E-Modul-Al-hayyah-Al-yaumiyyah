@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Uji Formatif 7 | الزيارة والعلاقات الاجتماعية</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0B0D10;--surface:#15181E;--gold:#D4AF37;--light:#F4D06F;--muted:#94A3B8;--white:#fff;--line:rgba(255,255,255,.1);--heading:'Playfair Display',serif;--body:'Inter',sans-serif;--arabic:'Amiri',serif}
+*{box-sizing:border-box;margin:0;padding:0}body{background:var(--bg);color:var(--white);font:16px/1.7 var(--body)}a{color:inherit;text-decoration:none}.container{width:min(900px,calc(100% - 32px));margin:auto}
+header{padding:18px 0;border-bottom:1px solid var(--line)}.nav{display:flex;justify-content:space-between;gap:14px;align-items:center}.brand{font:600 1.1rem var(--heading);color:var(--gold)}.back{color:var(--muted);font-size:.9rem}.back:hover{color:var(--gold)}
+.hero{text-align:center;padding:48px 0 28px;background:radial-gradient(circle at 50% 0,rgba(212,175,55,.13),transparent 65%)}.eyebrow{color:var(--gold);letter-spacing:2px;text-transform:uppercase;font-size:.75rem;font-weight:700}.hero h1{font:700 clamp(2rem,5vw,3.2rem) var(--arabic);color:var(--light);margin:8px}.hero h2{font:italic 1.4rem var(--heading);color:var(--muted)}.hero p{color:var(--muted);margin:12px auto;max-width:650px}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:22px;margin:18px 0}.instructions{color:var(--muted);font-size:.93rem}.progress-wrap{height:7px;background:#292d35;border-radius:20px;overflow:hidden;margin-top:15px}.progress{height:100%;width:0;background:linear-gradient(90deg,var(--gold),var(--light));transition:width .25s}
+.question{padding:22px 0;border-bottom:1px solid var(--line)}.question:last-child{border:0}.qhead{display:flex;justify-content:space-between;gap:12px;margin-bottom:10px}.qnum{color:var(--gold);font-weight:700}.qtype{font-size:.75rem;color:var(--muted);border:1px solid var(--line);padding:2px 8px;border-radius:20px}.prompt{font-weight:600;margin-bottom:12px}.arabic{font:700 1.65rem var(--arabic);direction:rtl;color:var(--light);margin:5px 0}
+.options{display:grid;gap:9px}.option{display:flex;align-items:flex-start;gap:10px;padding:11px 13px;border:1px solid var(--line);border-radius:8px;cursor:pointer;transition:.15s}.option:hover{border-color:rgba(212,175,55,.65);background:rgba(212,175,55,.05)}.option input{accent-color:var(--gold);margin-top:5px}.option:has(input:checked){border-color:var(--gold);background:rgba(212,175,55,.08)}
+input[type=text]{width:100%;background:#0f1217;color:white;border:1px solid var(--line);border-radius:7px;padding:12px;font:inherit;outline:none}input[type=text]:focus{border-color:var(--gold)}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}.btn{border:1px solid var(--gold);border-radius:5px;padding:11px 19px;font:600 .95rem var(--body);cursor:pointer}.primary{background:linear-gradient(135deg,var(--gold),#B8962E);color:var(--bg)}.secondary{background:transparent;color:var(--gold)}.btn:hover{transform:translateY(-1px)}
+.feedback{font-size:.88rem;margin-top:9px;padding:9px 11px;border-radius:6px;display:none}.feedback.good{display:block;color:#9fe0b2;background:rgba(46,160,90,.12)}.feedback.bad{display:block;color:#ffb1a9;background:rgba(210,70,60,.12)}
+.result{display:none;text-align:center;border-color:rgba(212,175,55,.4)}.score{font:700 3rem var(--heading);color:var(--gold)}.result p{color:var(--muted)}.result h3{font:600 1.5rem var(--heading);margin:8px}
+footer{text-align:center;padding:28px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line);margin-top:35px}
+@media(max-width:600px){.panel{padding:16px}.nav{align-items:flex-start;flex-direction:column}.qhead{align-items:flex-start}}
+</style>
+</head>
+<body>
+<header><div class="container nav"><a class="brand" href="index.html">الحياة اليومية</a><a class="back" href="7.html">← Kembali ke Materi Bab 7</a></div></header>
+<section class="hero"><div class="container"><div class="eyebrow">Al-Hayāh Al-Yaumiyyah · Bab 07</div><h1>اِخْتِبَارٌ تَكْوِينِيٌّ</h1><h2>Uji Formatif 7 — Kunjungan &amp; Hubungan Sosial</h2><p>Jawablah 10 soal berikut berdasarkan materi Bab 7. Pilih satu jawaban yang paling tepat atau isi jawaban singkat pada soal terakhir.</p></div></section>
+<main class="container">
+<div class="panel"><strong>Petunjuk pengerjaan</strong><p class="instructions">Pilih jawaban pada setiap nomor. Untuk soal isian singkat, ketik jawaban dalam bahasa Indonesia. Tekan “Periksa Jawaban” untuk melihat nilai dan umpan balik. Setiap soal bernilai 10 poin.</p><div class="progress-wrap"><div class="progress" id="progress"></div></div><p class="instructions" id="progressText" style="margin-top:7px">0 dari 10 soal dijawab</p></div>
+<form id="quiz" class="panel">
+<div class="question" data-q="1" data-answer="b"><div class="qhead"><span class="qnum">01 / 10</span><span class="qtype">Kosakata</span></div><div class="prompt">Apa arti dari <span class="arabic">ضَيْفٌ</span>?</div><div class="options"><label class="option"><input type="radio" name="q1" value="a"> Tuan rumah</label><label class="option"><input type="radio" name="q1" value="b"> Tamu</label><label class="option"><input type="radio" name="q1" value="c"> Tetangga</label><label class="option"><input type="radio" name="q1" value="d"> Kerabat</label></div><div class="feedback"></div></div>
+<div class="question" data-q="2" data-answer="c"><div class="qhead"><span class="qnum">02 / 10</span><span class="qtype">Kosakata</span></div><div class="prompt">Ungkapan bahasa Arab untuk “menjalin silaturahmi” adalah ....</div><div class="options"><label class="option"><input type="radio" name="q2" value="a"> تَهْنِئَةٌ</label><label class="option"><input type="radio" name="q2" value="b"> اِسْتِئْذَانٌ</label><label class="option"><input type="radio" name="q2" value="c"> صِلَةُ الرَّحِمِ</label><label class="option"><input type="radio" name="q2" value="d"> دَعْوَةٌ</label></div><div class="feedback"></div></div>
+<div class="question" data-q="3" data-answer="a"><div class="qhead"><span class="qnum">03 / 10</span><span class="qtype">Ungkapan</span></div><div class="prompt">Apa arti dari <span class="arabic">أَهْلًا وَسَهْلًا</span>?</div><div class="options"><label class="option"><input type="radio" name="q3" value="a"> Selamat datang</label><label class="option"><input type="radio" name="q3" value="b"> Sampai jumpa</label><label class="option"><input type="radio" name="q3" value="c"> Terima kasih</label><label class="option"><input type="radio" name="q3" value="d"> Mohon maaf</label></div><div class="feedback"></div></div>
+<div class="question" data-q="4" data-answer="d"><div class="qhead"><span class="qnum">04 / 10</span><span class="qtype">Adab bertamu</span></div><div class="prompt">Apa yang sebaiknya dilakukan sebelum memasuki rumah orang lain?</div><div class="options"><label class="option"><input type="radio" name="q4" value="a"> Langsung masuk tanpa memberi tanda</label><label class="option"><input type="radio" name="q4" value="b"> Membuka semua pintu</label><label class="option"><input type="radio" name="q4" value="c"> Duduk di ruang tamu tanpa izin</label><label class="option"><input type="radio" name="q4" value="d"> Mengucapkan salam dan meminta izin</label></div><div class="feedback"></div></div>
+<div class="question" data-q="5" data-answer="b"><div class="qhead"><span class="qnum">05 / 10</span><span class="qtype">Ungkapan</span></div><div class="prompt">Ungkapan yang berarti “Terima kasih atas jamuan yang baik” adalah ....</div><div class="options"><label class="option"><input type="radio" name="q5" value="a"> أَلْفُ مُبَارَكٍ</label><label class="option"><input type="radio" name="q5" value="b"> شُكْرًا عَلَى حُسْنِ الضِّيَافَةِ</label><label class="option"><input type="radio" name="q5" value="c"> هَلْ يُمْكِنُنِي الدُّخُولُ؟</label><label class="option"><input type="radio" name="q5" value="d"> كَيْفَ حَالُكَ؟</label></div><div class="feedback"></div></div>
+<div class="question" data-q="6" data-answer="a"><div class="qhead"><span class="qnum">06 / 10</span><span class="qtype">Tahniah</span></div><div class="prompt">Ungkapan yang tepat untuk mengucapkan “Selamat!” adalah ....</div><div class="options"><label class="option"><input type="radio" name="q6" value="a"> أَلْفُ مُبَارَكٍ!</label><label class="option"><input type="radio" name="q6" value="b"> مَعَ السَّلَامَةِ</label><label class="option"><input type="radio" name="q6" value="c"> هَلْ يُمْكِنُنِي الدُّخُولُ؟</label><label class="option"><input type="radio" name="q6" value="d"> وَعَلَيْكُمُ السَّلَامُ</label></div><div class="feedback"></div></div>
+<div class="question" data-q="7" data-answer="c"><div class="qhead"><span class="qnum">07 / 10</span><span class="qtype">Pemahaman dialog</span></div><div class="prompt">Dalam dialog, ungkapan <span class="arabic">تَفَضَّلِي بِالدُّخُولِ</span> disampaikan oleh Aisyah. Apa artinya?</div><div class="options"><label class="option"><input type="radio" name="q7" value="a"> Silakan duduk di sini</label><label class="option"><input type="radio" name="q7" value="b"> Terima kasih atas hadiahmu</label><label class="option"><input type="radio" name="q7" value="c"> Silakan masuk</label><label class="option"><input type="radio" name="q7" value="d"> Sampai bertemu lagi</label></div><div class="feedback"></div></div>
+<div class="question" data-q="8" data-answer="d"><div class="qhead"><span class="qnum">08 / 10</span><span class="qtype">Pemahaman</span></div><div class="prompt">Mengapa waktu berkunjung perlu diperhatikan?</div><div class="options"><label class="option"><input type="radio" name="q8" value="a"> Agar kunjungan berlangsung selama mungkin</label><label class="option"><input type="radio" name="q8" value="b"> Agar tamu tidak perlu memberi salam</label><label class="option"><input type="radio" name="q8" value="c"> Agar tuan rumah selalu menyediakan hadiah</label><label class="option"><input type="radio" name="q8" value="d"> Agar tidak mengganggu istirahat atau kesibukan tuan rumah</label></div><div class="feedback"></div></div>
+<div class="question" data-q="9" data-answer-text="ucapan selamat|selamat"><div class="qhead"><span class="qnum">09 / 10</span><span class="qtype">Isian singkat</span></div><div class="prompt">Tuliskan arti bahasa Indonesia dari <span class="arabic">تَهْنِئَةٌ</span>.</div><input type="text" name="q9" placeholder="Ketik jawabanmu di sini"><div class="feedback"></div></div>
+<div class="question" data-q="10" data-answer-text="tamu|seorang tamu"><div class="qhead"><span class="qnum">10 / 10</span><span class="qtype">Isian singkat</span></div><div class="prompt">Tuliskan arti bahasa Indonesia dari <span class="arabic">ضَيْفٌ</span>.</div><input type="text" name="q10" placeholder="Ketik jawabanmu di sini"><div class="feedback"></div></div>
+<div class="actions"><button type="button" class="btn primary" id="check">Periksa Jawaban</button><button type="reset" class="btn secondary" id="reset">Ulangi</button></div>
+</form>
+<section class="panel result" id="result" aria-live="polite"><div class="eyebrow">Hasil Evaluasi</div><div class="score" id="score">0/100</div><h3 id="remark">Terus berlatih!</h3><p id="detail"></p><div class="actions" style="justify-content:center"><a class="btn secondary" href="7.html">Pelajari Kembali Materi</a></div></section>
+</main>
+<footer>© 2026 Farah Elfaza · الحياة اليومية — Al-Hayāh Al-Yaumiyyah</footer>
+<script>
+const form=document.getElementById('quiz');
+const questions=[...document.querySelectorAll('.question')];
+const progress=document.getElementById('progress');
+const progressText=document.getElementById('progressText');
+function answeredCount(){return questions.filter(q=>q.querySelector('input[type=radio]:checked')||q.querySelector('input[type=text]')?.value.trim()).length}
+function updateProgress(){const n=answeredCount();progress.style.width=(n*10)+'%';progressText.textContent=n+' dari 10 soal dijawab'}
+form.addEventListener('change',updateProgress);form.addEventListener('input',updateProgress);
+document.getElementById('check').addEventListener('click',()=>{
+ let score=0,answered=0;
+ questions.forEach(q=>{
+  const fb=q.querySelector('.feedback');fb.className='feedback';fb.textContent='';
+  const radio=q.querySelector('input[type=radio]:checked');const text=q.querySelector('input[type=text]');
+  let correct=false,hasAnswer=false;
+  if(radio){answered++;hasAnswer=true;correct=radio.value===q.dataset.answer}
+  else if(text){const value=text.value.trim().toLocaleLowerCase('id');if(value){answered++;hasAnswer=true}const accepted=(q.dataset.answerText||'').split('|');correct=accepted.includes(value)}
+  if(correct){score+=10;fb.textContent='Benar!';fb.classList.add('good')}
+  else{const key=q.dataset.answerText||({1:'Tamu',2:'صِلَةُ الرَّحِمِ',3:'Selamat datang',4:'Mengucapkan salam dan meminta izin',5:'شُكْرًا عَلَى حُسْنِ الضِّيَافَةِ',6:'أَلْفُ مُبَارَكٍ',7:'Silakan masuk',8:'Agar tidak mengganggu istirahat atau kesibukan tuan rumah'}[q.dataset.q]);fb.textContent=(hasAnswer?'Belum tepat. ':'Belum dijawab. ')+'Jawaban: '+key;fb.classList.add('bad')}
+ });
+ const result=document.getElementById('result');result.style.display='block';document.getElementById('score').textContent=score+'/100';
+ document.getElementById('remark').textContent=score>=80?'مُمْتَازٌ · Sangat Baik!':score>=60?'جَيِّدٌ · Baik, terus tingkatkan!':'Terus berlatih!';
+ document.getElementById('detail').textContent='Jawaban terisi: '+answered+' dari 10 soal. Nilai dihitung dari 10 soal × 10 poin.';result.scrollIntoView({behavior:'smooth',block:'center'});
+});
+document.getElementById('reset').addEventListener('click',()=>{setTimeout(()=>{questions.forEach(q=>{const fb=q.querySelector('.feedback');fb.className='feedback';fb.textContent=''});document.getElementById('result').style.display='none';updateProgress()},0)});
+updateProgress();
+</script>
+</body></html>

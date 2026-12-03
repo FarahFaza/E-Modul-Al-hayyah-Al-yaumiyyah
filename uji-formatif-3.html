@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Uji Formatif 3 | الحياة اليومية</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0d10;--surface:#15181e;--gold:#d4af37;--light:#f4d06f;--white:#fff;--muted:#aab4c2;--line:#343943;--green:#54c58b;--red:#ff7777}
+*{box-sizing:border-box;margin:0;padding:0}body{background:var(--bg);color:var(--white);font:16px/1.7 Inter,sans-serif}.wrap{width:min(100% - 34px,850px);margin:auto}
+header{padding:20px 0;border-bottom:1px solid var(--line)}nav{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.brand{color:var(--gold);font-weight:700}.back{color:var(--muted);font-size:.9rem}
+.hero{text-align:center;padding:42px 0 28px}.eyebrow{color:var(--gold);letter-spacing:2px;font-size:.78rem;font-weight:700}.ar{font:700 2.4rem Amiri,serif;color:var(--light);direction:rtl}h1{font:700 clamp(1.8rem,4vw,2.7rem) "Playfair Display",serif;margin:5px 0 12px}.muted{color:var(--muted)}
+.info,.question,.result{background:var(--surface);border:1px solid #ffffff12;border-radius:13px;padding:22px;margin:16px 0}.info p{margin:4px 0}.question h3{font-size:1.04rem;margin-bottom:12px}.num{color:var(--gold);font-weight:700;margin-right:6px}.option{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border:1px solid var(--line);border-radius:8px;margin:8px 0;cursor:pointer}.option:hover{border-color:var(--gold)}input{accent-color:var(--gold);margin-top:5px}.arabic{font:1.4rem Amiri,serif;direction:rtl}.actions{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0}.btn{border:0;border-radius:7px;padding:12px 19px;background:var(--gold);color:#111;font-weight:700;cursor:pointer;font-size:.95rem}.btn.secondary{background:transparent;border:1px solid var(--gold);color:var(--gold)}.feedback{margin-top:10px;font-size:.9rem;color:var(--muted)}.result{display:none;border-color:#d4af3766}.score{font-size:2.3rem;color:var(--gold);font-weight:700}.correct{color:var(--green)}.wrong{color:var(--red)}footer{text-align:center;color:var(--muted);padding:25px 0;font-size:.85rem}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav><a class="brand" href="index.html">الحياة اليومية</a><a class="back" href="3.html">← Kembali ke Bab 3</a></nav></div></header>
+<main class="wrap">
+<div class="hero"><div class="eyebrow">BAB 03 · EVALUASI PEMBELAJARAN</div><div class="ar">الذَّهَابُ إِلَى الْعَمَلِ أَوِ الْجَامِعَةِ</div><h1>Uji Formatif 3</h1><p class="muted">Perjalanan ke Tempat Kerja atau Kampus</p></div>
+<div class="info"><p><strong>Petunjuk pengerjaan</strong></p><p>1. Bacalah setiap soal dengan teliti.</p><p>2. Pilih satu jawaban yang paling tepat.</p><p>3. Terdapat 10 soal pilihan ganda. Setiap jawaban benar bernilai 10.</p><p>4. Tekan tombol <strong>Periksa Jawaban</strong> untuk melihat nilai dan pembahasan.</p></div>
+<form id="quizForm">
+<div class="question"><h3><span class="num">1.</span> Apa arti kata <span class="arabic">الْجَامِعَةُ</span>?</h3>
+<label class="option"><input type="radio" name="q1" value="a"> A. Kantor</label><label class="option"><input type="radio" name="q1" value="b"> B. Universitas / kampus</label><label class="option"><input type="radio" name="q1" value="c"> C. Halte</label><label class="option"><input type="radio" name="q1" value="d"> D. Jalan</label><div class="feedback" id="f1"></div></div>
+<div class="question"><h3><span class="num">2.</span> Bahasa Arab dari “bus” adalah …</h3>
+<label class="option"><input type="radio" name="q2" value="a"> A. السَّيَّارَةُ</label><label class="option"><input type="radio" name="q2" value="b"> B. الْقِطَارُ</label><label class="option"><input type="radio" name="q2" value="c"> C. الْحَافِلَةُ</label><label class="option"><input type="radio" name="q2" value="d"> D. الدَّرَّاجَةُ</label><div class="feedback" id="f2"></div></div>
+<div class="question"><h3><span class="num">3.</span> Arti kalimat <span class="arabic">أَذْهَبُ إِلَى الْجَامِعَةِ</span> adalah …</h3>
+<label class="option"><input type="radio" name="q3" value="a"> A. Saya pulang dari kampus</label><label class="option"><input type="radio" name="q3" value="b"> B. Saya pergi ke kampus</label><label class="option"><input type="radio" name="q3" value="c"> C. Saya belajar di rumah</label><label class="option"><input type="radio" name="q3" value="d"> D. Saya bekerja di kantor</label><div class="feedback" id="f3"></div></div>
+<div class="question"><h3><span class="num">4.</span> Kata tanya yang tepat untuk menanyakan “Kapan kamu pergi?” adalah …</h3>
+<label class="option"><input type="radio" name="q4" value="a"> A. أَيْنَ</label><label class="option"><input type="radio" name="q4" value="b"> B. كَيْفَ</label><label class="option"><input type="radio" name="q4" value="c"> C. مَتَى</label><label class="option"><input type="radio" name="q4" value="d"> D. مَنْ</label><div class="feedback" id="f4"></div></div>
+<div class="question"><h3><span class="num">5.</span> Lengkapilah kalimat berikut: <span class="arabic">أَذْهَبُ ______ الْحَافِلَةِ</span> (Saya pergi dengan bus.)</h3>
+<label class="option"><input type="radio" name="q5" value="a"> A. إِلَى</label><label class="option"><input type="radio" name="q5" value="b"> B. مِنْ</label><label class="option"><input type="radio" name="q5" value="c"> C. بِـ</label><label class="option"><input type="radio" name="q5" value="d"> D. فِي</label><div class="feedback" id="f5"></div></div>
+<div class="question"><h3><span class="num">6.</span> Huruf jar <span class="arabic">مِنْ</span> memiliki arti …</h3>
+<label class="option"><input type="radio" name="q6" value="a"> A. Ke</label><label class="option"><input type="radio" name="q6" value="b"> B. Dari</label><label class="option"><input type="radio" name="q6" value="c"> C. Di dalam</label><label class="option"><input type="radio" name="q6" value="d"> D. Dengan</label><div class="feedback" id="f6"></div></div>
+<div class="question"><h3><span class="num">7.</span> Arti ungkapan <span class="arabic">كَيْفَ تَذْهَبُ إِلَى الْعَمَلِ؟</span> adalah …</h3>
+<label class="option"><input type="radio" name="q7" value="a"> A. Kapan kamu bekerja?</label><label class="option"><input type="radio" name="q7" value="b"> B. Siapa yang bekerja?</label><label class="option"><input type="radio" name="q7" value="c"> C. Bagaimana kamu pergi ke tempat kerja?</label><label class="option"><input type="radio" name="q7" value="d"> D. Di mana tempat kerjamu?</label><div class="feedback" id="f7"></div></div>
+<div class="question"><h3><span class="num">8.</span> Kata <span class="arabic">الْمَكْتَبُ</span> memiliki arti …</h3>
+<label class="option"><input type="radio" name="q8" value="a"> A. Kantor</label><label class="option"><input type="radio" name="q8" value="b"> B. Kampus</label><label class="option"><input type="radio" name="q8" value="c"> C. Kereta</label><label class="option"><input type="radio" name="q8" value="d"> D. Mahasiswa</label><div class="feedback" id="f8"></div></div>
+<div class="question"><h3><span class="num">9.</span> Pilih kalimat yang berarti “Saya pergi dengan mobil.”</h3>
+<label class="option"><input type="radio" name="q9" value="a"> A. أَذْهَبُ إِلَى السَّيَّارَةِ</label><label class="option"><input type="radio" name="q9" value="b"> B. أَذْهَبُ بِالسَّيَّارَةِ</label><label class="option"><input type="radio" name="q9" value="c"> C. أَذْهَبُ مِنَ السَّيَّارَةِ</label><label class="option"><input type="radio" name="q9" value="d"> D. أَذْهَبُ فِي السَّيَّارَةِ</label><div class="feedback" id="f9"></div></div>
+<div class="question"><h3><span class="num">10.</span> Makna kalimat <span class="arabic">أَصِلُ إِلَى الْجَامِعَةِ قَبْلَ الْمُحَاضَرَةِ</span> adalah …</h3>
+<label class="option"><input type="radio" name="q10" value="a"> A. Saya meninggalkan kampus setelah kuliah</label><label class="option"><input type="radio" name="q10" value="b"> B. Saya tiba di kampus sebelum perkuliahan</label><label class="option"><input type="radio" name="q10" value="c"> C. Saya pergi ke kantor pada malam hari</label><label class="option"><input type="radio" name="q10" value="d"> D. Saya naik bus menuju rumah</label><div class="feedback" id="f10"></div></div>
+<div class="actions"><button class="btn" type="submit">Periksa Jawaban</button><button class="btn secondary" type="reset" id="resetBtn">Ulangi</button></div>
+</form>
+<div class="result" id="result" aria-live="polite"><h2>Hasil Uji Formatif</h2><div class="score" id="score"></div><p id="message"></p><p class="muted" id="detail"></p><div class="actions"><a class="btn secondary" href="3.html">Pelajari Kembali Bab 3</a></div></div>
+</main>
+<footer>الحياة اليومية · Al-Hayāh Al-Yaumiyyah · Uji Formatif 3</footer>
+<script>
+const answers={q1:"b",q2:"c",q3:"b",q4:"c",q5:"c",q6:"b",q7:"c",q8:"a",q9:"b",q10:"b"};
+const explanations={
+q1:"الْجَامِعَةُ berarti universitas atau kampus.",q2:"الْحَافِلَةُ berarti bus.",q3:"أَذْهَبُ = saya pergi, إِلَى = ke, الْجَامِعَةِ = kampus.",q4:"مَتَى digunakan untuk menanyakan waktu atau kapan.",q5:"بِـ dapat bermakna dengan/menggunakan, sehingga بِالْحَافِلَةِ berarti dengan bus.",q6:"مِنْ berarti dari.",q7:"كَيْفَ berarti bagaimana; الْعَمَلِ berarti pekerjaan/tempat kerja.",q8:"الْمَكْتَبُ berarti kantor.",q9:"بِالسَّيَّارَةِ berarti dengan mobil.",q10:"أَصِلُ = saya tiba; قَبْلَ الْمُحَاضَرَةِ = sebelum perkuliahan."
+};
+document.getElementById("quizForm").addEventListener("submit",function(e){
+ e.preventDefault();let score=0,answered=0;
+ for(let i=1;i<=10;i++){const key="q"+i;const chosen=document.querySelector('input[name="'+key+'"]:checked');const box=document.getElementById("f"+i);
+ if(chosen){answered++;if(chosen.value===answers[key]){score+=10;box.innerHTML='<span class="correct">Benar.</span> '+explanations[key];}else{box.innerHTML='<span class="wrong">Belum tepat.</span> Jawaban benar: '+answers[key].toUpperCase()+'. '+explanations[key];}}
+ else{box.innerHTML='<span class="wrong">Belum dijawab.</span> Jawaban benar: '+answers[key].toUpperCase()+'. '+explanations[key];}
+ }
+ document.getElementById("score").textContent=score+"/100";
+ document.getElementById("message").textContent=score>=80?"Sangat baik! Pertahankan pemahamanmu.":score>=60?"Baik. Pelajari kembali bagian yang masih keliru.":"Tetap semangat. Baca kembali materi Bab 3, lalu coba lagi.";
+ document.getElementById("detail").textContent="Jawaban terisi: "+answered+" dari 10 soal.";
+ document.getElementById("result").style.display="block";document.getElementById("result").scrollIntoView({behavior:"smooth"});
+});
+document.getElementById("resetBtn").addEventListener("click",function(){setTimeout(()=>{for(let i=1;i<=10;i++)document.getElementById("f"+i).textContent="";document.getElementById("result").style.display="none";},0);});
+</script>
+</body>
+</html>

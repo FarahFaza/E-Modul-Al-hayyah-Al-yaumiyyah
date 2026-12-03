@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Uji Formatif 4 | الحياة اليومية</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0d10;--surface:#15181e;--gold:#d4af37;--light:#f4d06f;--white:#fff;--muted:#aab4c2;--line:#343943;--green:#54c58b;--red:#ff7777}
+*{box-sizing:border-box;margin:0;padding:0}body{background:var(--bg);color:var(--white);font:16px/1.7 Inter,sans-serif}.wrap{width:min(100% - 34px,850px);margin:auto}
+header{padding:20px 0;border-bottom:1px solid var(--line)}nav{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.brand{color:var(--gold);font-weight:700}.back{color:var(--muted);font-size:.9rem}
+.hero{text-align:center;padding:42px 0 28px}.eyebrow{color:var(--gold);letter-spacing:2px;font-size:.78rem;font-weight:700}.ar{font:700 2.4rem Amiri,serif;color:var(--light);direction:rtl}h1{font:700 clamp(1.8rem,4vw,2.7rem) "Playfair Display",serif;margin:5px 0 12px}.muted{color:var(--muted)}
+.info,.question,.result{background:var(--surface);border:1px solid #ffffff12;border-radius:13px;padding:22px;margin:16px 0}.info p{margin:4px 0}.question h3{font-size:1.04rem;margin-bottom:12px}.num{color:var(--gold);font-weight:700;margin-right:6px}.option{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border:1px solid var(--line);border-radius:8px;margin:8px 0;cursor:pointer}.option:hover{border-color:var(--gold)}input{accent-color:var(--gold);margin-top:5px}.arabic{font:1.4rem Amiri,serif;direction:rtl}.actions{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0}.btn{border:0;border-radius:7px;padding:12px 19px;background:var(--gold);color:#111;font-weight:700;cursor:pointer;font-size:.95rem}.btn.secondary{background:transparent;border:1px solid var(--gold);color:var(--gold)}.feedback{margin-top:10px;font-size:.9rem;color:var(--muted)}.result{display:none;border-color:#d4af3766}.score{font-size:2.3rem;color:var(--gold);font-weight:700}.correct{color:var(--green)}.wrong{color:var(--red)}footer{text-align:center;color:var(--muted);padding:25px 0;font-size:.85rem}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav><a class="brand" href="index.html">الحياة اليومية</a><a class="back" href="4.html">← Kembali ke Bab 4</a></nav></div></header>
+<main class="wrap">
+<div class="hero"><div class="eyebrow">BAB 04 · EVALUASI PEMBELAJARAN</div><div class="ar">التَّسَوُّقُ وَإِدَارَةُ الْمِيزَانِيَّةِ</div><h1>Uji Formatif 4</h1><p class="muted">Berbelanja dan Manajemen Anggaran</p></div>
+<div class="info"><p><strong>Petunjuk pengerjaan</strong></p><p>1. Bacalah setiap soal dengan teliti.</p><p>2. Pilih satu jawaban yang paling tepat.</p><p>3. Terdapat 10 soal pilihan ganda. Setiap jawaban benar bernilai 10.</p><p>4. Tekan tombol <strong>Periksa Jawaban</strong> untuk melihat nilai dan pembahasan.</p></div>
+<form id="quizForm">
+<div class="question"><h3><span class="num">1.</span> Apa arti kata <span class="arabic">السُّوقُ</span>?</h3>
+<label class="option"><input type="radio" name="q1" value="a"> A. Kantor</label><label class="option"><input type="radio" name="q1" value="b"> B. Pasar</label><label class="option"><input type="radio" name="q1" value="c"> C. Kampus</label><label class="option"><input type="radio" name="q1" value="d"> D. Rumah sakit</label><div class="feedback" id="f1"></div></div>
+<div class="question"><h3><span class="num">2.</span> Bahasa Arab dari “penjual” adalah …</h3>
+<label class="option"><input type="radio" name="q2" value="a"> A. الْمُشْتَرِي</label><label class="option"><input type="radio" name="q2" value="b"> B. الْبَائِعُ</label><label class="option"><input type="radio" name="q2" value="c"> C. الطَّالِبُ</label><label class="option"><input type="radio" name="q2" value="d"> D. الْمُوَظَّفُ</label><div class="feedback" id="f2"></div></div>
+<div class="question"><h3><span class="num">3.</span> Arti ungkapan <span class="arabic">كَمْ سِعْرُ هَذَا؟</span> adalah …</h3>
+<label class="option"><input type="radio" name="q3" value="a"> A. Apa warna barang ini?</label><label class="option"><input type="radio" name="q3" value="b"> B. Siapa pemilik barang ini?</label><label class="option"><input type="radio" name="q3" value="c"> C. Berapa harga barang ini?</label><label class="option"><input type="radio" name="q3" value="d"> D. Di mana barang ini dijual?</label><div class="feedback" id="f3"></div></div>
+<div class="question"><h3><span class="num">4.</span> Kata bahasa Arab yang berarti “mahal” adalah …</h3>
+<label class="option"><input type="radio" name="q4" value="a"> A. رَخِيصٌ</label><label class="option"><input type="radio" name="q4" value="b"> B. جَيِّدٌ</label><label class="option"><input type="radio" name="q4" value="c"> C. غَالٍ</label><label class="option"><input type="radio" name="q4" value="d"> D. قَرِيبٌ</label><div class="feedback" id="f4"></div></div>
+<div class="question"><h3><span class="num">5.</span> Arti kata <span class="arabic">الْخَصْمُ</span> adalah …</h3>
+<label class="option"><input type="radio" name="q5" value="a"> A. Potongan harga / diskon</label><label class="option"><input type="radio" name="q5" value="b"> B. Uang tunai</label><label class="option"><input type="radio" name="q5" value="c"> C. Barang dagangan</label><label class="option"><input type="radio" name="q5" value="d"> D. Pembeli</label><div class="feedback" id="f5"></div></div>
+<div class="question"><h3><span class="num">6.</span> Ungkapan yang tepat untuk mengatakan “Saya ingin membeli tas” adalah …</h3>
+<label class="option"><input type="radio" name="q6" value="a"> A. أُرِيدُ شِرَاءَ حَقِيبَةٍ</label><label class="option"><input type="radio" name="q6" value="b"> B. أَذْهَبُ إِلَى الْجَامِعَةِ</label><label class="option"><input type="radio" name="q6" value="c"> C. كَمْ عُمْرُكَ؟</label><label class="option"><input type="radio" name="q6" value="d"> D. أَنَا مِنَ الْبَيْتِ</label><div class="feedback" id="f6"></div></div>
+<div class="question"><h3><span class="num">7.</span> Apa arti kalimat <span class="arabic">هَذَا غَالٍ جِدًّا</span>?</h3>
+<label class="option"><input type="radio" name="q7" value="a"> A. Ini sangat murah</label><label class="option"><input type="radio" name="q7" value="b"> B. Ini sangat mahal</label><label class="option"><input type="radio" name="q7" value="c"> C. Ini sangat bagus</label><label class="option"><input type="radio" name="q7" value="d"> D. Ini barang baru</label><div class="feedback" id="f7"></div></div>
+<div class="question"><h3><span class="num">8.</span> Ungkapan yang digunakan untuk meminta penjual menurunkan harga adalah …</h3>
+<label class="option"><input type="radio" name="q8" value="a"> A. إِلَى اللِّقَاءِ</label><label class="option"><input type="radio" name="q8" value="b"> B. مَتَى تَذْهَبُ؟</label><label class="option"><input type="radio" name="q8" value="c"> C. هَلْ يُمْكِنُ أَنْ تُخَفِّضَ السِّعْرَ؟</label><label class="option"><input type="radio" name="q8" value="d"> D. أَيْنَ الْجَامِعَةُ؟</label><div class="feedback" id="f8"></div></div>
+<div class="question"><h3><span class="num">9.</span> Salah satu langkah mengatur anggaran belanja adalah …</h3>
+<label class="option"><input type="radio" name="q9" value="a"> A. Membeli semua barang yang diinginkan</label><label class="option"><input type="radio" name="q9" value="b"> B. Berbelanja tanpa memperhatikan harga</label><label class="option"><input type="radio" name="q9" value="c"> C. Mengutamakan kebutuhan daripada keinginan</label><label class="option"><input type="radio" name="q9" value="d"> D. Menghabiskan seluruh uang yang dimiliki</label><div class="feedback" id="f9"></div></div>
+<div class="question"><h3><span class="num">10.</span> Dalam percakapan, jika penjual mengatakan <span class="arabic">سِعْرُهَا خَمْسُونَ أَلْفَ رُوبِيَّةٍ</span>, berapakah harga tas tersebut?</h3>
+<label class="option"><input type="radio" name="q10" value="a"> A. Dua puluh ribu rupiah</label><label class="option"><input type="radio" name="q10" value="b"> B. Tiga puluh ribu rupiah</label><label class="option"><input type="radio" name="q10" value="c"> C. Empat puluh ribu rupiah</label><label class="option"><input type="radio" name="q10" value="d"> D. Lima puluh ribu rupiah</label><div class="feedback" id="f10"></div></div>
+<div class="actions"><button class="btn" type="submit">Periksa Jawaban</button><button class="btn secondary" type="reset" id="resetBtn">Ulangi</button></div>
+</form>
+<div class="result" id="result" aria-live="polite"><h2>Hasil Uji Formatif</h2><div class="score" id="score"></div><p id="message"></p><p class="muted" id="detail"></p><div class="actions"><a class="btn secondary" href="4.html">Pelajari Kembali Bab 4</a></div></div>
+</main>
+<footer>الحياة اليومية · Al-Hayāh Al-Yaumiyyah · Uji Formatif 4</footer>
+<script>
+const answers={q1:"b",q2:"b",q3:"c",q4:"c",q5:"a",q6:"a",q7:"b",q8:"c",q9:"c",q10:"d"};
+const explanations={
+q1:"السُّوقُ berarti pasar.",q2:"الْبَائِعُ berarti penjual, sedangkan الْمُشْتَرِي berarti pembeli.",q3:"كَمْ سِعْرُ هَذَا؟ digunakan untuk menanyakan harga barang.",q4:"غَالٍ berarti mahal; رَخِيصٌ berarti murah.",q5:"الْخَصْمُ berarti potongan harga atau diskon.",q6:"أُرِيدُ berarti saya ingin; شِرَاءَ حَقِيبَةٍ berarti membeli tas.",q7:"هَذَا = ini, غَالٍ = mahal, جِدًّا = sangat.",q8:"Ungkapan tersebut berarti 'Bisakah Anda menurunkan harga?'.",q9:"Anggaran membantu kita mengutamakan kebutuhan dan mengendalikan pengeluaran.",q10:"خَمْسُونَ أَلْفَ رُوبِيَّةٍ berarti lima puluh ribu rupiah."
+};
+document.getElementById("quizForm").addEventListener("submit",function(e){
+ e.preventDefault();let score=0,answered=0;
+ for(let i=1;i<=10;i++){const key="q"+i;const chosen=document.querySelector('input[name="'+key+'"]:checked');const box=document.getElementById("f"+i);
+ if(chosen){answered++;if(chosen.value===answers[key]){score+=10;box.innerHTML='<span class="correct">Benar.</span> '+explanations[key];}else{box.innerHTML='<span class="wrong">Belum tepat.</span> Jawaban benar: '+answers[key].toUpperCase()+'. '+explanations[key];}}
+ else{box.innerHTML='<span class="wrong">Belum dijawab.</span> Jawaban benar: '+answers[key].toUpperCase()+'. '+explanations[key];}
+ }
+ document.getElementById("score").textContent=score+"/100";
+ document.getElementById("message").textContent=score>=80?"Sangat baik! Pertahankan pemahamanmu.":score>=60?"Baik. Pelajari kembali bagian yang masih keliru.":"Tetap semangat. Baca kembali materi Bab 4, lalu coba lagi.";
+ document.getElementById("detail").textContent="Jawaban terisi: "+answered+" dari 10 soal.";
+ document.getElementById("result").style.display="block";document.getElementById("result").scrollIntoView({behavior:"smooth"});
+});
+document.getElementById("resetBtn").addEventListener("click",function(){setTimeout(()=>{for(let i=1;i<=10;i++)document.getElementById("f"+i).textContent="";document.getElementById("result").style.display="none";},0);});
+</script>
+</body>
+</html>

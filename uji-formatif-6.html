@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Uji Formatif 6 | أوقات الفراغ والهوايات</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0B0D10;--surface:#15181E;--gold:#D4AF37;--light:#F4D06F;--muted:#94A3B8;--white:#fff;--line:rgba(255,255,255,.1);--heading:'Playfair Display',serif;--body:'Inter',sans-serif;--arabic:'Amiri',serif}
+*{box-sizing:border-box;margin:0;padding:0}body{background:var(--bg);color:var(--white);font:16px/1.7 var(--body)}a{color:inherit;text-decoration:none}.container{width:min(900px,calc(100% - 32px));margin:auto}
+header{padding:18px 0;border-bottom:1px solid var(--line)}.nav{display:flex;justify-content:space-between;gap:14px;align-items:center}.brand{font:600 1.1rem var(--heading);color:var(--gold)}.back{color:var(--muted);font-size:.9rem}.back:hover{color:var(--gold)}
+.hero{text-align:center;padding:48px 0 28px;background:radial-gradient(circle at 50% 0,rgba(212,175,55,.13),transparent 65%)}.eyebrow{color:var(--gold);letter-spacing:2px;text-transform:uppercase;font-size:.75rem;font-weight:700}.hero h1{font:700 clamp(2rem,5vw,3.2rem) var(--arabic);color:var(--light);margin:8px}.hero h2{font:italic 1.4rem var(--heading);color:var(--muted)}.hero p{color:var(--muted);margin:12px auto;max-width:650px}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:22px;margin:18px 0}.instructions{color:var(--muted);font-size:.93rem}.progress-wrap{height:7px;background:#292d35;border-radius:20px;overflow:hidden;margin-top:15px}.progress{height:100%;width:0;background:linear-gradient(90deg,var(--gold),var(--light));transition:width .25s}
+.question{padding:22px 0;border-bottom:1px solid var(--line)}.question:last-child{border:0}.qhead{display:flex;justify-content:space-between;gap:12px;margin-bottom:10px}.qnum{color:var(--gold);font-weight:700}.qtype{font-size:.75rem;color:var(--muted);border:1px solid var(--line);padding:2px 8px;border-radius:20px}.prompt{font-weight:600;margin-bottom:12px}.arabic{font:700 1.65rem var(--arabic);direction:rtl;color:var(--light);margin:5px 0}
+.options{display:grid;gap:9px}.option{display:flex;align-items:flex-start;gap:10px;padding:11px 13px;border:1px solid var(--line);border-radius:8px;cursor:pointer;transition:.15s}.option:hover{border-color:rgba(212,175,55,.65);background:rgba(212,175,55,.05)}.option input{accent-color:var(--gold);margin-top:5px}.option:has(input:checked){border-color:var(--gold);background:rgba(212,175,55,.08)}
+input[type=text]{width:100%;background:#0f1217;color:white;border:1px solid var(--line);border-radius:7px;padding:12px;font:inherit;outline:none}input[type=text]:focus{border-color:var(--gold)}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}.btn{border:1px solid var(--gold);border-radius:5px;padding:11px 19px;font:600 .95rem var(--body);cursor:pointer}.primary{background:linear-gradient(135deg,var(--gold),#B8962E);color:var(--bg)}.secondary{background:transparent;color:var(--gold)}.btn:hover{transform:translateY(-1px)}
+.feedback{font-size:.88rem;margin-top:9px;padding:9px 11px;border-radius:6px;display:none}.feedback.good{display:block;color:#9fe0b2;background:rgba(46,160,90,.12)}.feedback.bad{display:block;color:#ffb1a9;background:rgba(210,70,60,.12)}
+.result{display:none;text-align:center;border-color:rgba(212,175,55,.4)}.score{font:700 3rem var(--heading);color:var(--gold)}.result p{color:var(--muted)}.result h3{font:600 1.5rem var(--heading);margin:8px}
+footer{text-align:center;padding:28px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line);margin-top:35px}
+@media(max-width:600px){.panel{padding:16px}.nav{align-items:flex-start;flex-direction:column}.qhead{align-items:flex-start}}
+</style>
+</head>
+<body>
+<header><div class="container nav"><a class="brand" href="index.html">الحياة اليومية</a><a class="back" href="6.html">← Kembali ke Materi Bab 6</a></div></header>
+<section class="hero"><div class="container"><div class="eyebrow">Al-Hayāh Al-Yaumiyyah · Bab 06</div><h1>اِخْتِبَارٌ تَكْوِينِيٌّ</h1><h2>Uji Formatif 6 — Waktu Luang &amp; Hobi</h2><p>Jawablah 10 soal berikut berdasarkan materi Bab 6. Pilih satu jawaban yang paling tepat untuk setiap soal.</p></div></section>
+<main class="container">
+<div class="panel"><strong>Petunjuk pengerjaan</strong><p class="instructions">Pilih jawaban pada setiap nomor. Untuk soal isian singkat, ketik jawaban dalam bahasa Indonesia. Tekan tombol “Periksa Jawaban” untuk melihat nilai dan umpan balik. Setiap soal bernilai 10 poin.</p><div class="progress-wrap"><div class="progress" id="progress"></div></div><p class="instructions" id="progressText" style="margin-top:7px">0 dari 10 soal dijawab</p></div>
+<form id="quiz" class="panel">
+<div class="question" data-q="1" data-answer="b"><div class="qhead"><span class="qnum">01 / 10</span><span class="qtype">Kosakata</span></div><div class="prompt">Apa arti dari <span class="arabic">هِوَايَةٌ</span>?</div><div class="options">
+<label class="option"><input type="radio" name="q1" value="a"> Waktu luang</label><label class="option"><input type="radio" name="q1" value="b"> Hobi</label><label class="option"><input type="radio" name="q1" value="c"> Perjalanan</label><label class="option"><input type="radio" name="q1" value="d"> Olahraga</label></div><div class="feedback"></div></div>
+<div class="question" data-q="2" data-answer="c"><div class="qhead"><span class="qnum">02 / 10</span><span class="qtype">Kosakata</span></div><div class="prompt">Bahasa Arab dari “berenang” adalah ....</div><div class="options"><label class="option"><input type="radio" name="q2" value="a"> الرَّسْمُ</label><label class="option"><input type="radio" name="q2" value="b"> الْكِتَابَةُ</label><label class="option"><input type="radio" name="q2" value="c"> السِّبَاحَةُ</label><label class="option"><input type="radio" name="q2" value="d"> الطَّبْخُ</label></div><div class="feedback"></div></div>
+<div class="question" data-q="3" data-answer="a"><div class="qhead"><span class="qnum">03 / 10</span><span class="qtype">Pemahaman</span></div><div class="prompt">Kalimat <span class="arabic">أُحِبُّ الْقِرَاءَةَ</span> memiliki arti ....</div><div class="options"><label class="option"><input type="radio" name="q3" value="a"> Saya suka membaca</label><label class="option"><input type="radio" name="q3" value="b"> Saya suka berenang</label><label class="option"><input type="radio" name="q3" value="c"> Hobi saya olahraga</label><label class="option"><input type="radio" name="q3" value="d"> Saya tidak suka membaca</label></div><div class="feedback"></div></div>
+<div class="question" data-q="4" data-answer="d"><div class="qhead"><span class="qnum">04 / 10</span><span class="qtype">Kosakata</span></div><div class="prompt">Apa arti dari <span class="arabic">كُرَةُ الْقَدَمِ</span>?</div><div class="options"><label class="option"><input type="radio" name="q4" value="a"> Bola basket</label><label class="option"><input type="radio" name="q4" value="b"> Bola voli</label><label class="option"><input type="radio" name="q4" value="c"> Permainan catur</label><label class="option"><input type="radio" name="q4" value="d"> Sepak bola</label></div><div class="feedback"></div></div>
+<div class="question" data-q="5" data-answer="b"><div class="qhead"><span class="qnum">05 / 10</span><span class="qtype">Ungkapan</span></div><div class="prompt">Ungkapan bahasa Arab yang berarti “Dengan senang hati!” adalah ....</div><div class="options"><label class="option"><input type="radio" name="q5" value="a"> عَذْرًا</label><label class="option"><input type="radio" name="q5" value="b"> بِكُلِّ سُرُورٍ</label><label class="option"><input type="radio" name="q5" value="c"> لَا أَسْتَطِيعُ</label><label class="option"><input type="radio" name="q5" value="d"> مَاذَا تَفْعَلُ؟</label></div><div class="feedback"></div></div>
+<div class="question" data-q="6" data-answer="a"><div class="qhead"><span class="qnum">06 / 10</span><span class="qtype">Tata ungkapan</span></div><div class="prompt">Untuk bertanya “Apa yang kamu lakukan pada waktu luang?”, kalimat yang tepat adalah ....</div><div class="options"><label class="option"><input type="radio" name="q6" value="a"> مَاذَا تَفْعَلُ فِي وَقْتِ الْفَرَاغِ؟</label><label class="option"><input type="radio" name="q6" value="b"> كَمْ عُمْرُكَ؟</label><label class="option"><input type="radio" name="q6" value="c"> أَيْنَ تَسْكُنُ؟</label><label class="option"><input type="radio" name="q6" value="d"> مَتَى تَذْهَبُ إِلَى الْجَامِعَةِ؟</label></div><div class="feedback"></div></div>
+<div class="question" data-q="7" data-answer="c"><div class="qhead"><span class="qnum">07 / 10</span><span class="qtype">Pemahaman dialog</span></div><div class="prompt">Dalam dialog, hobi Ahmad adalah ....</div><div class="options"><label class="option"><input type="radio" name="q7" value="a"> Membaca dan berenang</label><label class="option"><input type="radio" name="q7" value="b"> Bermain catur dan memasak</label><label class="option"><input type="radio" name="q7" value="c"> Menggambar dan fotografi</label><label class="option"><input type="radio" name="q7" value="d"> Sepak bola dan bersepeda</label></div><div class="feedback"></div></div>
+<div class="question" data-q="8" data-answer="d"><div class="qhead"><span class="qnum">08 / 10</span><span class="qtype">Ungkapan</span></div><div class="prompt">Apa fungsi ungkapan <span class="arabic">هَلْ تُرِيدُ أَنْ ...؟</span>?</div><div class="options"><label class="option"><input type="radio" name="q8" value="a"> Memperkenalkan diri</label><label class="option"><input type="radio" name="q8" value="b"> Meminta maaf</label><label class="option"><input type="radio" name="q8" value="c"> Menanyakan alamat</label><label class="option"><input type="radio" name="q8" value="d"> Mengajak atau menanyakan kesediaan</label></div><div class="feedback"></div></div>
+<div class="question" data-q="9" data-answer-text="menulis"><div class="qhead"><span class="qnum">09 / 10</span><span class="qtype">Isian singkat</span></div><div class="prompt">Tuliskan arti bahasa Indonesia dari <span class="arabic">الْكِتَابَةُ</span>.</div><input type="text" name="q9" placeholder="Ketik jawabanmu di sini"><div class="feedback"></div></div>
+<div class="question" data-q="10" data-answer-text="hobi saya adalah membaca"><div class="qhead"><span class="qnum">10 / 10</span><span class="qtype">Isian singkat</span></div><div class="prompt">Terjemahkan kalimat <span class="arabic">هِوَايَتِي الْقِرَاءَةُ</span> ke bahasa Indonesia.</div><input type="text" name="q10" placeholder="Ketik jawabanmu di sini"><div class="feedback"></div></div>
+<div class="actions"><button type="button" class="btn primary" id="check">Periksa Jawaban</button><button type="reset" class="btn secondary" id="reset">Ulangi</button></div>
+</form>
+<section class="panel result" id="result" aria-live="polite"><div class="eyebrow">Hasil Evaluasi</div><div class="score" id="score">0/100</div><h3 id="remark">Terus berlatih!</h3><p id="detail"></p><div class="actions" style="justify-content:center"><a class="btn secondary" href="6.html">Pelajari Kembali Materi</a></div></section>
+</main>
+<footer>© 2026 Farah Elfaza · الحياة اليومية — Al-Hayāh Al-Yaumiyyah</footer>
+<script>
+const form=document.getElementById('quiz');
+const questions=[...document.querySelectorAll('.question')];
+const progress=document.getElementById('progress');
+const progressText=document.getElementById('progressText');
+function answeredCount(){return questions.filter(q=>q.querySelector('input[type=radio]:checked')||q.querySelector('input[type=text]')?.value.trim()).length}
+function updateProgress(){const n=answeredCount();progress.style.width=(n*10)+'%';progressText.textContent=n+' dari 10 soal dijawab'}
+form.addEventListener('change',updateProgress);form.addEventListener('input',updateProgress);
+document.getElementById('check').addEventListener('click',()=>{
+ let score=0,answered=0;
+ questions.forEach(q=>{
+  const fb=q.querySelector('.feedback');fb.className='feedback';fb.textContent='';
+  const radio=q.querySelector('input[type=radio]:checked');
+  const text=q.querySelector('input[type=text]');
+  let correct=false;
+  if(radio){answered++;correct=radio.value===q.dataset.answer}
+  else if(text){const value=text.value.trim().toLocaleLowerCase('id');if(value)answered++;const accepted=q.dataset.answerText.split('|');correct=accepted.includes(value)}
+  if(correct){score+=10;fb.textContent='Benar!';fb.classList.add('good')}
+  else{let answer=q.dataset.answerText||({1:'Hobi',2:'السِّبَاحَةُ',3:'Saya suka membaca',4:'Sepak bola',5:'بِكُلِّ سُرُورٍ',6:'مَاذَا تَفْعَلُ فِي وَقْتِ الْفَرَاغِ؟',7:'Menggambar dan fotografi',8:'Mengajak atau menanyakan kesediaan'}[q.dataset.q]);fb.textContent=(answered&&((radio)||(text&&text.value.trim()))?'Belum tepat. ':'Belum dijawab. ')+'Jawaban: '+answer;fb.classList.add('bad')}
+ });
+ const result=document.getElementById('result');result.style.display='block';document.getElementById('score').textContent=score+'/100';
+ document.getElementById('remark').textContent=score>=80?'مُمْتَازٌ · Sangat Baik!':score>=60?'جَيِّدٌ · Baik, terus tingkatkan!':'Terus berlatih!';
+ document.getElementById('detail').textContent='Jawaban terisi: '+answered+' dari 10 soal. Nilai dihitung dari 10 soal × 10 poin.';result.scrollIntoView({behavior:'smooth',block:'center'});
+});
+document.getElementById('reset').addEventListener('click',()=>{setTimeout(()=>{questions.forEach(q=>{const fb=q.querySelector('.feedback');fb.className='feedback';fb.textContent=''});document.getElementById('result').style.display='none';updateProgress()},0)});
+updateProgress();
+</script>
+</body></html>
